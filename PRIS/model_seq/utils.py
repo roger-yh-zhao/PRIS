@@ -275,7 +275,7 @@ def run_a_train_epoch(epoch, model, data_loader, optimizer, affi_weight=1.0, typ
 
 		nuc_type_loss += nuc_type.item() * batch.unique().size(0)
 		bond_loss += bond.item() * batch.unique().size(0)
-		total_loss +=  nuc_type_loss * type_weight + bond_loss * aux_weight
+		total_loss =  nuc_type_loss * type_weight + bond_loss * aux_weight
 		
 		#print('Step, Total Loss: {:.3f}, MDN: {:.3f}'.format(total_loss, mdn_loss))
 		if np.isinf(mdn_loss) or np.isnan(mdn_loss): break
