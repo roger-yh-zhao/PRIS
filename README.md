@@ -21,9 +21,7 @@ The demo is avaiable at [https://github.com/roger-yh-zhao/PRIS/test](https://git
 
 2.1 Instructions.
 
-
-
-## Build environment
+Build environment:
 
 ```
 # pri.tar.gz is available at https://doi.org/10.5281/zenodo.22651663
@@ -49,9 +47,7 @@ unzip PRIS-main.zip
 
 3.1 Instructions to run on data.
 
-
-
-## Example
+Example:
 
 Convert pdb structure to graph:
 
