@@ -31,7 +31,7 @@ tar -xzvf pri.tar.gz
 conda activate pri
 ```
 
-## Installation
+Installation:
 
 ```
 #PRIS-main.zip is available at <https://github.com/roger-yh-zhao/PRIS>.
@@ -46,8 +46,6 @@ unzip PRIS-main.zip
 ## **3.DEMO**
 
 3.1 Instructions to run on data.
-
-Example:
 
 Convert pdb structure to graph:
 
