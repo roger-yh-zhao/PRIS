@@ -21,7 +21,7 @@ The demo is avaiable at [https://github.com/roger-yh-zhao/PRIS/test](https://git
 
 2.1 Instructions.
 
-########################################################################
+
 
 ## Build environment
 
@@ -41,7 +41,7 @@ mv PRIS-main.zip yourpath/PRIS-main.zip
 unzip PRIS-main.zip
 ```
 
-########################################################################
+
 
 2.2 Build environment and Installation typically takes less than 5 minutes.
 
@@ -49,7 +49,7 @@ unzip PRIS-main.zip
 
 3.1 Instructions to run on data.
 
-########################################################################
+
 
 ## Example
 
@@ -78,7 +78,7 @@ Calculate metrics:
 python metric.py
 ```
 
-########################################################################
+
 
 3.2 Expected output is avaiable at [https://github.com/roger-yh-zhao/PRIS/test/result](https://github.com/roger-yh-zhao/PRIS/tree/main/test/result).
 
@@ -118,39 +118,3 @@ Output the pwm:
 ```
 python test_model.py -m weight_MS2.pth -featsl 27 -e gps -gps_local ASGAT -gps_global SparseAttention -input xxx
 ```
-
-
-
-
-Build environment
--------
-````
-# pri.tar.gz is available at https://doi.org/10.5281/zenodo.22651663
-mv pri.tar.gz yourpath/anaconda3/envs/pri/pri.tar.gz  
-cd yourpath/anaconda3/envs/pri
-tar -xzvf pri.tar.gz
-conda activate pri
-````
-
-Example
--------
-
-Convert pdb structure to graph:
-````
-python pdb2graph.py
-````
-
-Output the pwm:
-````
-python test_model.py -m weight_MS2.pth -featsl 27 -e gps -gps_local ASGAT -gps_global SparseAttention
-````
-
-Convert pwm to score:
-````
-python pwm2score.py
-````
-
-Calculate metrics:
-````
-python metric.py
-````
