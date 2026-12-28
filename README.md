@@ -5,9 +5,9 @@
 
 <img src="https://github.com/user-attachments/assets/89dde754-fca6-4f68-bafa-a2a3d627fb45" width="500px">
 
-The code is avaiable at <https://github.com/roger-yh-zhao/PRIS>.
+The code is available at <https://github.com/roger-yh-zhao/PRIS>.
 
-The demo is avaiable at [https://github.com/roger-yh-zhao/PRIS/test](https://github.com/roger-yh-zhao/PRIS/tree/main/test).
+The demo is available at [https://github.com/roger-yh-zhao/PRIS/test](https://github.com/roger-yh-zhao/PRIS/tree/main/test).
 
 ## **1.System requirements**
 
@@ -92,7 +92,7 @@ hf download biohub/esm3-sm-open-v1 --local-dir .
 Extract ESM3 embeddings:
 
 ```
-#preper xxx.pdb and esmxxx.seq
+#prepare xxx.pdb and esmxxx.seq
 mv xxx.pdb yourpath/PRIS-main/test/xxx.pdb
 mv esmxxx.seq yourpath/PRIS-main/test/esmxxx.seq
 
