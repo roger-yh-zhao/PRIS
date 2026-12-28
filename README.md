@@ -74,7 +74,7 @@ python metric.py
 
 
 
-3.2 Expected output is avaiable at [https://github.com/roger-yh-zhao/PRIS/test/result](https://github.com/roger-yh-zhao/PRIS/tree/main/test/result).
+3.2 Expected output is available at [https://github.com/roger-yh-zhao/PRIS/test/result](https://github.com/roger-yh-zhao/PRIS/tree/main/test/result).
 
 3.3 The demo typically takes less than 5 minutes to run. The "Output the pwm" step typically takes less than 1 minute to run.
 
